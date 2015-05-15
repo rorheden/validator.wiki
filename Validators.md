@@ -1,5 +1,3 @@
-# Validators
-
 ### Minimum (`min`)
 
 The lowest boundary of a type. I.e. the lowest a number or the length of a string can be.
