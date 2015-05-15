@@ -70,9 +70,9 @@ Pointers, strings, integers, floats, maps, arrays and slices.
 * regexp
 * func
 
-## Custom Validators
+# Custom Validators
 
-### Global
+## Global
 
 Register a global validator by calling `validator.Register(name string, validator ValidatorFn)`.
 
@@ -80,6 +80,6 @@ Register a global validator by calling `validator.Register(name string, validato
         // ...
     })
     
-### Struct local
+## On structure
 
-Use the `func` validator tag to assign a custom validator method on your structure. See `func` under the `Validators` section above for more information.
+Use the `func` validator tag to assign a custom validator method on your structure.
