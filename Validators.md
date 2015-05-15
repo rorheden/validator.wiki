@@ -4,7 +4,7 @@
 |:------------- | --------- |:--------------------- |
 | [Minimum](#minimum-min)       | min       | The lowest boundary of a type. I.e. the lowest a number or the length of a string can be. |
 | [Maximum](#maximum-max)       | max       | The highest boundary of a type. I.e. the highest a number or the length of a string can be. |
-| [Not empty](#not-empty-not-empty)     | not_empty       | Assert that a type is not empty. I.e. that a number or the length of a string is not 0, or that the value of a pointer is not `nil`. |
+| [Not empty](#not-empty-not_empty)     | not_empty       | Assert that a type is not empty. I.e. that a number or the length of a string is not 0, or that the value of a pointer is not `nil`. |
 | [Empty](#empty-empty)     | empty       | Assert that a type is empty. I.e. that a number or the length of a string is 0, or that the value of a pointer is `nil`. |
 
 ## Minimum (min)
