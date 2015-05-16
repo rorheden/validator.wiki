@@ -44,7 +44,7 @@ Assert that a type is not empty. I.e. that a number or the length of a string is
     
 ### Supports
 
-Pointers, strings, integers, floats, maps, arrays and slices.
+Strings, integers, floats, maps, arrays and slices.
 
 ## Empty (empty)
 
@@ -56,7 +56,7 @@ Assert that a type is empty. I.e. that a number or the length of a string is 0, 
     
 ### Supports
 
-Pointers, strings, integers, floats, maps, arrays and slices.
+Strings, integers, floats, maps, arrays and slices.
 
 ## Not documented yet...
 
