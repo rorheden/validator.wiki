@@ -8,4 +8,4 @@ What built-in validators are available and how to use them.
 
 ### [Code samples](https://github.com/typerandom/validator/tree/master/examples)
 
-Code samples showing various features of the library.
+Working code that shows how to use the library.
