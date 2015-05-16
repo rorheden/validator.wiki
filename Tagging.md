@@ -31,5 +31,5 @@ Tag your structures with *validate* tags as shown below.
 
     Value int     `validate:"not_empty,max(10)"`                // Value must be between 1 and 10.
     Value *int    `validate:"nil|not_empty,max(10)"`            // Value must be nil OR between 1 and 10.
-    Value string  `validate:"empty,regex(´^[a-z_]*$´),max(64)"` // Value must not be empty, contain characters "a-z_" and be less than 64 characters.
+    Value string  `validate:"empty,regex(´^[a-z_]*$´),max(64)"` // Value cannot be empty and must contain characters "a-z_" and be less than 64 characters.
     Value *string `validate:"not_empty,func"`                   // Value cannot be empty (nil, or empty string) and must pass validation using local validator method ValidateValue().
