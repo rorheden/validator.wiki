@@ -10,7 +10,7 @@ In order to specify how fields of a structure should be validated, fields must b
     method_name(param1, param2)    // Multiple parameters.
     method_name(123, 123.456)      // Numeric parameter.
     method_name(true, false)       // Boolean parameter.
-    method_name(nil)               // Nil parameter.
+    method_name(nil, null)         // Nil parameter. 'null' is an alias for 'nil'.
     method_name,other_method_name  // Validator method AND operator, same as (method_name AND other_method_name).
     method_name|other_method_name  // Validator group OR operator, same as ((method_name) OR (other_method_name)).
 
