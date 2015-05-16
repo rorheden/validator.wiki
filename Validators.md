@@ -60,6 +60,7 @@ Strings, integers, floats, maps, arrays and slices.
 
 ## Not documented yet...
 
+* nil
 * empty
 * equal
 * contain
