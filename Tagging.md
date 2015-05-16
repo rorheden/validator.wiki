@@ -27,7 +27,7 @@ Tag your structures with *validate* tags as shown below.
         StructField   *OtherStruct  // If not nil, then fields of StructField will also be validated.
     }
 
-#### Real world examples
+#### Real examples
 
     Value int     `validate:"not_empty,max(10)"`                // Value must be between 1 and 10.
     Value *int    `validate:"nil|not_empty,max(10)"`            // Value must be nil OR between 1 and 10.
