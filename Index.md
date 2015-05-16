@@ -1,6 +1,6 @@
 ### [Tagging](https://github.com/typerandom/validator/wiki/Tagging)
 
-Describes how to tag your structures.
+How to tag your structures.
 
 ### [Validators](https://github.com/typerandom/validator/wiki/Validators)
 
